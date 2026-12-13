@@ -1,0 +1,14 @@
+extract_inventory: pinned commit 0085a1ff885d6a446369cf73a4430f75af22be55
+extract_inventory: input files 16
+extract_inventory: constants 3 asserted
+extract_inventory: constant maxPreimageLength=128
+extract_inventory: constant maxSerializedCondition=128
+extract_inventory: constant maxSerializedFulfillment=256
+extract_inventory: transactions 6 codes [1, 2, 4, 13, 14, 15]
+extract_inventory: ledger entries 2 ['ltESCROW', 'ltPAYCHAN']
+extract_inventory: feature rows 8 [{'kind': 'FIX', 'name': 'TokenEscrowV1', 'supported': 'yes', 'vote': 'DefaultNo'}, {'kind': 'FEATURE', 'name': 'TokenEscrow', 'supported': 'yes', 'vote': 'DefaultNo'}, {'kind': 'FIX', 'name': 'PayChanCancelAfter', 'supported': 'yes', 'vote': 'DefaultNo'}, {'kind': 'FIX', 'name': 'PayChanRecipientOwnerDir', 'supported': 'yes', 'vote': 'DefaultYes'}, {'kind': 'FEATURE', 'name': 'CryptoConditionsSuite', 'supported': 'yes', 'vote': 'Obsolete'}, {'kind': 'RETIRE', 'name': 'PayChan', 'supported': 'retired', 'vote': 'retired'}, {'kind': 'RETIRE', 'name': 'CryptoConditions', 'supported': 'retired', 'vote': 'retired'}, {'kind': 'RETIRE', 'name': 'Escrow', 'supported': 'retired', 'vote': 'retired'}]
+extract_inventory: flags 2
+extract_inventory: result codes 6 ['tecCRYPTOCONDITION_ERROR', 'tecUNFUNDED_PAYMENT', 'tefBAD_SIGNATURE', 'temBAD_EXPIRATION', 'temBAD_SIGNATURE', 'temBAD_SIGNER']
+extract_inventory: rpc ['account_channels', 'channel_authorize', 'channel_verify']
+extract_inventory: anchors 53 resolved
+extract_inventory: ALL CHECKS PASSED
