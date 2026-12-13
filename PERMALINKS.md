@@ -2,9 +2,9 @@
 
 Pinned source: https://github.com/postfiatorg/postfiatd/tree/0085a1ff885d6a446369cf73a4430f75af22be55
 
-- Pack HEAD commit: `__PACK_HEAD__`
-- CI run URL: `__CI_RUN_URL__`
-- Pages URL: `__PAGES_URL__`
+- Pack HEAD commit: `43a26788d4d0a1b65e59ef6197d9377b7cf9cca8`
+- CI run URL: `https://github.com/araupooo/postfiatd-escrow-payment-channel/actions/runs/49055407753`
+- Pages URL: `https://araupooo.github.io/postfiatd-escrow-payment-channel/`
 - Repository: https://github.com/araupooo/postfiatd-escrow-payment-channel
 
 ## Claim sources
